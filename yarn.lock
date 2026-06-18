@@ -629,12 +629,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/runtime@npm:^7.23.9":
-  version: 7.25.4
-  resolution: "@babel/runtime@npm:7.25.4"
+"@babel/runtime@npm:^7.26.10":
+  version: 7.26.10
+  resolution: "@babel/runtime@npm:7.26.10"
   dependencies:
     regenerator-runtime: "npm:^0.14.0"
-  checksum: 10/70d2a420c24a3289ea6c4addaf3a1c4186bc3d001c92445faa3cd7601d7d2fbdb32c63b3a26b9771e20ff2f511fa76b726bf256f823cdb95bc37b8eadbd02f70
+  checksum: 10/9d7ff8e96abe3791047c1138789c742411e3ef19c4d7ca18ce916f83cec92c06ec5dc64401759f6dd1e377cf8a01bbd2c62e033eb7550f435cf6579768d0d4a5
   languageName: node
   linkType: hard
 
@@ -2368,7 +2368,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
     webextension-polyfill: "npm:^0.12.0"
   peerDependencies:
     "@metamask/keyring-controller": ^21.0.0
@@ -2455,7 +2455,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@metamask/assets-controllers@workspace:packages/assets-controllers"
   dependencies:
-    "@babel/runtime": "npm:^7.23.9"
+    "@babel/runtime": "npm:^7.26.10"
     "@ethereumjs/util": "npm:^9.1.0"
     "@ethersproject/abi": "npm:^5.7.0"
     "@ethersproject/address": "npm:^5.7.0"
@@ -2493,12 +2493,12 @@ __metadata:
     "@types/uuid": "npm:^8.3.0"
     async-mutex: "npm:^0.5.0"
     bitcoin-address-validation: "npm:^2.2.3"
-    bn.js: "npm:^5.2.1"
+    bn.js: "npm:^5.2.3"
     deepmerge: "npm:^4.2.2"
     immer: "npm:^9.0.6"
     jest: "npm:^27.5.1"
     jest-environment-jsdom: "npm:^27.5.1"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     multiformats: "npm:^13.1.0"
     nock: "npm:^13.3.1"
     single-call-balance-checker-abi: "npm:^1.0.0"
@@ -2507,7 +2507,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
     webextension-polyfill: "npm:^0.12.0"
   peerDependencies:
     "@metamask/accounts-controller": ^26.0.0
@@ -2607,7 +2607,7 @@ __metadata:
     deepmerge: "npm:^4.2.2"
     jest: "npm:^27.5.1"
     jest-environment-jsdom: "npm:^27.5.1"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     nock: "npm:^13.3.1"
     ts-jest: "npm:^27.1.4"
     typedoc: "npm:^0.24.8"
@@ -2638,7 +2638,7 @@ __metadata:
     deepmerge: "npm:^4.2.2"
     jest: "npm:^27.5.1"
     jest-environment-jsdom: "npm:^27.5.1"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     nock: "npm:^13.3.1"
     ts-jest: "npm:^27.1.4"
     typedoc: "npm:^0.24.8"
@@ -2708,7 +2708,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@metamask/controller-utils@workspace:packages/controller-utils"
   dependencies:
-    "@babel/runtime": "npm:^7.23.9"
+    "@babel/runtime": "npm:^7.26.10"
     "@ethereumjs/util": "npm:^9.1.0"
     "@metamask/auto-changelog": "npm:^3.4.4"
     "@metamask/eth-query": "npm:^4.0.0"
@@ -2718,7 +2718,7 @@ __metadata:
     "@types/bn.js": "npm:^5.1.5"
     "@types/jest": "npm:^27.4.1"
     bignumber.js: "npm:^9.1.2"
-    bn.js: "npm:^5.2.1"
+    bn.js: "npm:^5.2.3"
     cockatiel: "npm:^3.1.2"
     deepmerge: "npm:^4.2.2"
     eth-ens-namehash: "npm:^2.0.8"
@@ -2781,7 +2781,7 @@ __metadata:
     isomorphic-fetch: "npm:^3.0.0"
     jest: "npm:^27.5.1"
     jest-silent-reporter: "npm:^0.5.0"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     nock: "npm:^13.3.1"
     prettier: "npm:^3.3.3"
     prettier-2: "npm:prettier@^2.8.8"
@@ -3022,7 +3022,7 @@ __metadata:
     ts-jest: "npm:^27.1.4"
     typedoc: "npm:^0.24.8"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3252,7 +3252,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@metamask/gas-fee-controller@workspace:packages/gas-fee-controller"
   dependencies:
-    "@babel/runtime": "npm:^7.23.9"
+    "@babel/runtime": "npm:^7.26.10"
     "@metamask/auto-changelog": "npm:^3.4.4"
     "@metamask/base-controller": "npm:^8.0.0"
     "@metamask/controller-utils": "npm:^11.6.0"
@@ -3265,7 +3265,7 @@ __metadata:
     "@types/jest": "npm:^27.4.1"
     "@types/jest-when": "npm:^2.7.3"
     "@types/uuid": "npm:^8.3.0"
-    bn.js: "npm:^5.2.1"
+    bn.js: "npm:^5.2.3"
     deepmerge: "npm:^4.2.2"
     jest: "npm:^27.5.1"
     jest-when: "npm:^3.4.2"
@@ -3275,7 +3275,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@babel/runtime": ^7.0.0
     "@metamask/network-controller": ^22.0.0
@@ -3385,7 +3385,7 @@ __metadata:
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
     ulid: "npm:^2.3.0"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3477,7 +3477,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3499,7 +3499,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3562,7 +3562,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/accounts-controller": ^26.0.0
     "@metamask/snaps-controllers": ^9.19.0
@@ -3589,7 +3589,7 @@ __metadata:
     deepmerge: "npm:^4.2.2"
     jest: "npm:^27.5.1"
     jsonschema: "npm:^1.4.1"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     ts-jest: "npm:^27.1.4"
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
@@ -3646,7 +3646,7 @@ __metadata:
     immer: "npm:^9.0.6"
     jest: "npm:^27.5.1"
     jest-when: "npm:^3.4.2"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     loglevel: "npm:^1.8.1"
     nock: "npm:^13.3.1"
     node-fetch: "npm:^2.7.0"
@@ -3657,7 +3657,7 @@ __metadata:
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
     uri-js: "npm:^4.4.1"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -3700,7 +3700,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/keyring-controller": ^21.0.0
     "@metamask/profile-sync-controller": ^10.0.0
@@ -3828,7 +3828,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/network-controller": ^22.0.0
   languageName: unknown
@@ -3855,7 +3855,7 @@ __metadata:
     "@types/jest": "npm:^27.4.1"
     deepmerge: "npm:^4.2.2"
     jest: "npm:^27.5.1"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     ts-jest: "npm:^27.1.4"
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
@@ -3946,7 +3946,7 @@ __metadata:
     deepmerge: "npm:^4.2.2"
     immer: "npm:^9.0.6"
     jest: "npm:^27.5.1"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     nock: "npm:^13.3.1"
     sinon: "npm:^9.2.4"
     ts-jest: "npm:^27.1.4"
@@ -3994,7 +3994,7 @@ __metadata:
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   languageName: unknown
   linkType: soft
 
@@ -4040,7 +4040,7 @@ __metadata:
     deepmerge: "npm:^4.2.2"
     immer: "npm:^9.0.6"
     jest: "npm:^27.5.1"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     nock: "npm:^13.3.1"
     sinon: "npm:^9.2.4"
     ts-jest: "npm:^27.1.4"
@@ -4070,12 +4070,12 @@ __metadata:
     deepmerge: "npm:^4.2.2"
     jest: "npm:^27.5.1"
     jsonschema: "npm:^1.4.1"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     ts-jest: "npm:^27.1.4"
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/approval-controller": ^7.0.0
     "@metamask/keyring-controller": ^21.0.0
@@ -4248,7 +4248,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@metamask/transaction-controller@workspace:packages/transaction-controller"
   dependencies:
-    "@babel/runtime": "npm:^7.23.9"
+    "@babel/runtime": "npm:^7.26.10"
     "@ethereumjs/common": "npm:^4.4.0"
     "@ethereumjs/tx": "npm:^5.4.0"
     "@ethereumjs/util": "npm:^9.1.0"
@@ -4275,20 +4275,20 @@ __metadata:
     "@types/jest": "npm:^27.4.1"
     "@types/node": "npm:^16.18.54"
     async-mutex: "npm:^0.5.0"
-    bn.js: "npm:^5.2.1"
+    bn.js: "npm:^5.2.3"
     deepmerge: "npm:^4.2.2"
     eth-method-registry: "npm:^4.0.0"
     fast-json-patch: "npm:^3.1.1"
     immer: "npm:^9.0.6"
     jest: "npm:^27.5.1"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     nock: "npm:^13.3.1"
     sinon: "npm:^9.2.4"
     ts-jest: "npm:^27.1.4"
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@babel/runtime": ^7.0.0
     "@metamask/accounts-controller": ^26.0.0
@@ -4319,16 +4319,16 @@ __metadata:
     "@metamask/transaction-controller": "npm:^48.0.0"
     "@metamask/utils": "npm:^11.2.0"
     "@types/jest": "npm:^27.4.1"
-    bn.js: "npm:^5.2.1"
+    bn.js: "npm:^5.2.3"
     deepmerge: "npm:^4.2.2"
     immer: "npm:^9.0.6"
     jest: "npm:^27.5.1"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     ts-jest: "npm:^27.1.4"
     typedoc: "npm:^0.24.8"
     typedoc-plugin-missing-exports: "npm:^2.0.0"
     typescript: "npm:~5.2.2"
-    uuid: "npm:^8.3.2"
+    uuid: "npm:^14.0.0"
   peerDependencies:
     "@metamask/approval-controller": ^7.0.0
     "@metamask/eth-block-tracker": ">=9"
@@ -6752,6 +6752,13 @@ __metadata:
   version: 4.12.0
   resolution: "bn.js@npm:4.12.0"
   checksum: 10/10f8db196d3da5adfc3207d35d0a42aa29033eb33685f20ba2c36cadfe2de63dad05df0a20ab5aae01b418d1c4b3d4d205273085262fa020d17e93ff32b67527
+  languageName: node
+  linkType: hard
+
+"bn.js@npm:^5.2.3":
+  version: 5.2.3
+  resolution: "bn.js@npm:5.2.3"
+  checksum: 10/dfb3927e0d531e6ec4f191597ce6f7f7665310c356fef5f968ada676b8058027f959af42eaa37b5f5c63617e819d3741813025ab15dd71a90f2e74698df0b58e
   languageName: node
   linkType: hard
 
@@ -11023,6 +11030,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"lodash@npm:^4.18.1":
+  version: 4.18.1
+  resolution: "lodash@npm:4.18.1"
+  checksum: 10/306fea53dfd39dad1f03d45ba654a2405aebd35797b673077f401edb7df2543623dc44b9effbb98f69b32152295fff725a4cec99c684098947430600c6af0c3f
+  languageName: node
+  linkType: hard
+
 "loglevel@npm:^1.8.1":
   version: 1.9.1
   resolution: "loglevel@npm:1.9.1"
@@ -13964,6 +13978,15 @@ __metadata:
   version: 1.0.1
   resolution: "utils-merge@npm:1.0.1"
   checksum: 10/5d6949693d58cb2e636a84f3ee1c6e7b2f9c16cb1d42d0ecb386d8c025c69e327205aa1c69e2868cc06a01e5e20681fbba55a4e0ed0cce913d60334024eae798
+  languageName: node
+  linkType: hard
+
+"uuid@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "uuid@npm:14.0.0"
+  bin:
+    uuid: dist-node/bin/uuid
+  checksum: 10/8ee9b98f9650e25555515f7a28d3c3ae9364e72f7bb19b9e08b681bc135338beba5509b2830f6ae1cfaba4d45401da0d16d4d109b977097bc3d6ba0c5583341b
   languageName: node
   linkType: hard
 
